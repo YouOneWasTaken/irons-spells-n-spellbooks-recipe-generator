@@ -6,8 +6,8 @@ RECIPE_DIRECTORY = root_directory / "spell_recipes"
 
 # Dont mess with these above :P
 
-PAPER = '"minecraft:paper"'
-INK_START = '"irons_spellbooks:'
-INK_END = '_ink"'
+
+INK_START = "irons_spellbooks:"
+INK_END = "_ink"
 
 

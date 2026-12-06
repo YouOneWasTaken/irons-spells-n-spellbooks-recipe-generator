@@ -1,9 +1,0 @@
-{
-  "irons_spellbooks:power_multiplier": 7.0,
-  "irons_spellbooks:min_rarity": "epic",
-  "irons_spellbooks:cooldown_in_seconds": 5.0,
-  "irons_spellbooks:mana_cost_multiplier": 3.5,
-  "irons_spellbooks:allow_crafting": false,
-  "irons_spellbooks:max_level": 1,
-  "irons_spellbooks:enabled": true
-}
