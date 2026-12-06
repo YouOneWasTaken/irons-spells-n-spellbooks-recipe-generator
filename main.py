@@ -1,15 +1,18 @@
 from pathlib import Path
+import json
+from constants import CONFIG_DIRECTORY, RECIPE_DIRECTORY, INK_START, INK_END, PAPER
 
 def main():
     
-    root_directory = Path(__file__).resolve().parent
-    config_directory = root_directory / "spell_configs"
-    recipe_directory = root_directory / "spell_recipes"
+    
 
 
-    for json_file in config_directory.glob("*.json"):
+    for json_file in CONFIG_DIRECTORY.glob("*.json"):
         
             print(json_file.stem)
+            file_to_write = RECIPE_DIRECTORY / json_file.name
+            file_to_write.write_text("Copium")
+            
 
 
 
